@@ -90,7 +90,7 @@ function App() {
         <div className="content">
           <div className="page-heading">
             <div><p className="eyebrow">YOUR WORKSPACE</p><h1>{filter === 'All' ? 'My tasks' : filter}</h1></div>
-            <p className="date">Thursday, December 17</p>
+            <p className="date">Friday, December 17</p>
           </div>
 
           {composerOpen && (
