@@ -1,18 +1,30 @@
-name: react-app-ci
+name: todo-app-pipeline
 on:
   push:
     branches: [ shubhu ]
+  pull_request:
+    branches: [ shubhu ]
 jobs:
   build:
+    name: react-app-build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository my repository
         uses: actions/checkout@v4
 
+      - name: Print hello world message
+        run: echo "Hello World"
+      - name: Print working directory
+        run: pwd
+      - name: List file in the current directory
+        run: ls -la
+      - name: print node version
+        run: node -v
+
       - name: Use Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '20'
           cache: 'npm'
 
       - name: Install dependencies
