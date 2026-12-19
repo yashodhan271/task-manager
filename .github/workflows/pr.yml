@@ -39,7 +39,7 @@ jobs:
         run: ls -la
       - name: Print the node version
         run: node -v
-
+#      - name: Print the npm version
       - name: Use Node.js
         uses: actions/setup-node@v4
         with:
